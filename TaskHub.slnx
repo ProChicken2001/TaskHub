@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TaskHub.shared/TaskHub.shared.csproj" />
+  <Project Path="TaskHub/TaskHub.csproj" />
+</Solution>
